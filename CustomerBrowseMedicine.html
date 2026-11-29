@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediShop - Browse Medicines</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <h1>MediShop</h1>
+
+    <div>
+        <a href="CustomerBrowseMedicine.html" class="active">Browse medicines</a>
+        <a href="CustomerCheckout.html">Checkout</a>
+        <a href="CustomerMyOrder.html">My orders</a>
+        <a href="CustomerUploadPrescription.html" class="active">Upload prescription</a>
+        <a href="CustomerReviewsansdFieldset.html">Reviews and feedback</a>
+        <a href="CustomerRateourStore.html">Rate our store</a>
+        <a href="Customerpanel.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+
+    <fieldset>
+        <legend><h2>Browse medicines</h2></legend>
+        <p>Find the medicine you need</p>
+        <form>
+            <input type="text" placeholder="Search medicine" size="30">
+            <select>
+                <option>All vendors</option>
+                <option>ACI</option>
+                <option>Square</option>
+                <option>Beximco</option>
+            </select>
+            <select>
+                <option>All types</option>
+                <option>Liquid</option>
+                <option>Solid</option>
+            </select>
+            <strong>&nbsp; 6 medicines found</strong>
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <legend><h3>Available Medicines</h3></legend>
+        <table width="100%">
+            <tr>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge ok">Liquid</span></p>
+                        <h3>Savlon</h3>
+                        <p>ACI<br>$ 85.00</p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge ok">Solid</span></p>
+                        <h3>Vitamin C</h3>
+                        <p>Square<br>$ 20.00</p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge ok">Liquid</span></p>
+                        <h3>Cough syrup</h3>
+                        <p>Beximco<br>$ 70.00</p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge ok">Liquid</span></p>
+                        <h3>Herbal syrup</h3>
+                        <p>Square<br>$ 55.00</p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge pending">Solid</span></p>
+                        <h3>Amoxicillin 250mg</h3>
+                        <p>Beximco<br>$ 2.00</p>
+                        <p><strong class="bad">[Prescription Required]</strong></p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+                <td valign="top" width="25%">
+                    <fieldset>
+                        <p align="right"><span class="badge ok">Solid</span></p>
+                        <h3>Napa</h3>
+                        <p>Beximco<br>$ 5.00</p>
+                        <input type="button" value="Add to cart">
+                    </fieldset>
+                </td>
+                <td width="25%"></td>
+                <td width="25%"></td>
+            </tr>
+        </table>
+    </fieldset>
+    <script src="js/script.js"></script>
+</body>
+</html>
