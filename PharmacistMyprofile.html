@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - My Profile</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    
+    <br><br>
+    
+    <h2>My profile</h2>
+    <p>Update your information</p>
+    
+    <br>
+    
+    <fieldset>
+        <legend>
+            <h3>Personal information</h3>
+        </legend>
+        
+        <form id="profileForm" action="" method="POST" enctype="multipart/form-data">
+            <table width="100%" cellpadding="5">
+                <tr>
+                    <td>
+                        <label for="full_name">Full name</label><br>
+                        <input type="text" id="full_name" name="full_name">
+                    </td>
+                    <td>
+                        <label for="email">Email address</label><br>
+                        <input type="email" id="email" name="email">
+                    </td>
+                    <td>
+                        <label for="phone">Phone number</label><br>
+                        <input type="text" id="phone" name="phone">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="address">Address</label><br>
+                        <input type="text" id="address" name="address">
+                    </td>
+                    <td>
+                        <label for="license_number">License number</label><br>
+                        <input type="text" id="license_number" name="license_number">
+                    </td>
+                </tr>
+            </table>
+            
+            <br>
+            
+            <input type="button" id="cancelProfileBtn" value="Cancel">
+            <input type="submit" id="saveProfileBtn" name="save_profile" value="Save changes">
+        </form>
+    </fieldset>
+    
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>
