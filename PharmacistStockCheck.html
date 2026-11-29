@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - Stock Check</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    
+    <br><br>
+    
+    <h2>Stock check</h2>
+    <p>View only</p>
+    
+    <br>
+    
+    <form id="stockSearchForm" action="" method="GET">
+        <label for="q" class="sr-only">Search medicine</label>
+        <input type="text" id="q" name="q" placeholder="Search medicine" size="40">
+        <input type="submit" value="Search">
+    </form>
+    
+    <br><br>
+    
+    <fieldset>
+        <legend>
+            <h3>Stock Information</h3>
+        </legend>
+        
+        <table border="1" width="100%">
+            <tr>
+                <th>Medicine</th>
+                <th>Category</th>
+                <th>Stock</th>
+                <th>Expiry</th>
+                <th>Needs prescription</th>
+            </tr>
+            <tr align="center">
+                <td>Napa 500mg</td>
+                <td>Painkiller</td>
+                <td>8 <strong>[Low]</strong></td>
+                <td>Jan 2027</td>
+                <td>No</td>
+            </tr>
+            <tr align="center">
+                <td>Amoxicillin 500mg</td>
+                <td>Antibiotic</td>
+                <td>40</td>
+                <td>Aug 2027</td>
+                <td>Yes</td>
+            </tr>
+            <tr align="center">
+                <td>Vitamin C</td>
+                <td>Vitamin</td>
+                <td>60</td>
+                <td>Dec 2026 <strong>[Expiring]</strong></td>
+                <td>No</td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>
