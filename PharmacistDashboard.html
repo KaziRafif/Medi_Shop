@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    
+    <br><br>
+    
+    <h2>Dashboard</h2>
+    <p>Welcome back, Siyam</p>
+    
+    <br>
+    
+    <table border="1" width="100%">
+        <tr align="center">
+            <td>
+                <h2>3</h2>
+                <p>Pending prescriptions</p>
+            </td>
+            <td>
+                <h2>12</h2>
+                <p>Purchase limits set</p>
+            </td>
+            <td>
+                <h2>2</h2>
+                <p>Payments awaiting confirmation</p>
+            </td>
+            <td>
+                <h2>5</h2>
+                <p>Verified today</p>
+            </td>
+        </tr>
+    </table>
+    
+    <br><br>
+    
+    <fieldset>
+        <legend>
+            <h3>Recent prescription records</h3>
+        </legend>
+        
+        <table border="1" width="100%">
+            <tr>
+                <th>Order</th>
+                <th>Medicine</th>
+                <th>Customer</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr align="center" data-order-id="1042">
+                <td>#1042</td>
+                <td>Amoxicillin 500mg</td>
+                <td>Siyam</td>
+                <td><span class="badge pending">Pending</span></td>
+                <td>
+                    <input type="button" class="good" value="Verify">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1043">
+                <td>#1043</td>
+                <td>Napa 500mg</td>
+                <td>Rafi</td>
+                <td><span class="badge ok">Verified</span></td>
+                <td>
+                    <input type="button" value="View">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1044">
+                <td>#1044</td>
+                <td>Cough syrup</td>
+                <td>Sakib</td>
+                <td><span class="badge bad">Rejected</span></td>
+                <td>
+                    <input type="button" value="View">
+                </td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    
+    <br>
+    
+    <input type="button" value="Verify prescriptions">
+    <input type="button" value="Set purchase limits">
+    <input type="button" value="Confirm payment">
+    
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>
