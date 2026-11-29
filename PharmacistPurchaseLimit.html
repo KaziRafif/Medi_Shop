@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - Purchase Limits</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    <br><br>
+    
+    <h2>Purchase limits</h2>
+    <p>Limit per medicine and customer</p>
+    
+    <br>
+    
+    <fieldset>
+        <legend>
+            <h3>Set a limit</h3>
+        </legend>
+        
+        <form id="purchaseLimitForm" action="" method="POST">
+            <table width="100%">
+                <tr>
+                    <td>
+                        <label for="medicine">Medicine</label><br>
+                        <select id="medicine" name="medicine">
+                            <option value="napa_500">Napa 500mg</option>
+                            <option value="amoxicillin_500">Amoxicillin 500mg</option>
+                            <option value="cough_syrup">Cough syrup</option>
+                        </select>
+                    </td>
+                    <td>
+                        <label for="customer">Customer</label><br>
+                        <select id="customer" name="customer">
+                            <option value="all">All customers</option>
+                            <option value="siyam">Siyam</option>
+                            <option value="sakib">Sakib</option>
+                        </select>
+                    </td>
+                    <td>
+                        <label for="max_qty">Maximum quantity</label><br>
+                        <input type="number" id="max_qty" name="max_qty" min="1">
+                    </td>
+                    <td>
+                        <label for="period">Period</label><br>
+                        <select id="period" name="period">
+                            <option value="per_order">Per order</option>
+                            <option value="per_day">Per day</option>
+                            <option value="per_month">Per month</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+            <br>
+            <input type="submit" name="save_limit" value="Save limit">
+        </form>
+    </fieldset>
+    
+    <br><br>
+    
+    <fieldset>
+        <legend>
+            <h3>Active limits</h3>
+        </legend>
+        
+        <table border="1" width="100%">
+            <tr>
+                <th>Medicine</th>
+                <th>Customer</th>
+                <th>Max qty</th>
+                <th>Period</th>
+                <th>Action</th>
+            </tr>
+            <tr align="center">
+                <td>Napa 500mg</td>
+                <td>All customers</td>
+                <td>20</td>
+                <td>Per month</td>
+                <td>
+                    <input type="button" value="Edit">
+                    <input type="button" class="danger" value="Remove">
+                </td>
+            </tr>
+            <tr align="center">
+                <td>Amoxicillin 500mg</td>
+                <td>Siyam</td>
+                <td>10</td>
+                <td>Per order</td>
+                <td>
+                    <input type="button" value="Edit">
+                    <input type="button" class="danger" value="Remove">
+                </td>
+            </tr>
+            <tr align="center">
+                <td>Cough syrup</td>
+                <td>Sakib</td>
+                <td>2</td>
+                <td>Per day</td>
+                <td>
+                    <input type="button" value="Edit">
+                    <input type="button" class="danger" value="Remove">
+                </td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>
