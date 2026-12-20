@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-// Faculty style: view e data ashe controller theke
+
 if (!isset($_SESSION['reviews_view_data'])) {
     header("Location: ../controllers/review_controllers.php");
     exit();
