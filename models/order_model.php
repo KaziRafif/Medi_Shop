@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 <?php
 require_once __DIR__ . '/db.php';
 
@@ -183,6 +185,7 @@ function ph_order_update_status($id, $newStatus) {
 
 ?>
 =======
+>>>>>>> origin/main
 <?php
 require_once __DIR__ . '/db.php';
 
@@ -366,4 +369,7 @@ function ph_order_update_status($id, $newStatus) {
 ?>
 
 ?>
+<<<<<<< HEAD
+=======
+>>>>>>> origin/main
 >>>>>>> origin/main
