@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 <?php
 $host = "localhost";
 $user = "root";
@@ -14,6 +16,7 @@ if (!$conn) {
 mysqli_set_charset($conn, "utf8mb4");
 ?>
 =======
+>>>>>>> origin/main
 <?php
 $host = "localhost";
 $user = "root";
@@ -28,4 +31,7 @@ if (!$conn) {
 
 mysqli_set_charset($conn, "utf8mb4");
 ?>
+<<<<<<< HEAD
+=======
+>>>>>>> origin/main
 >>>>>>> origin/main
