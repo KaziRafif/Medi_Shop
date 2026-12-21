@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop - Pharmacist Panel</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+
+    <h1>MediShop Pharmacist Panel</h1>
+
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+
+    <br><br>
+
+    <fieldset>
+        <legend>
+            <h2>Prescriptions</h2>
+        </legend>
+        <p>Check before approving medicine orders</p>
+    </fieldset>
+
+    <br><br>
+
+    <table border="0" width="100%" cellpadding="10" cellspacing="0">
+        <tr valign="top">
+            <td width="50%">
+                <fieldset>
+                    <legend>
+                        <h3>Pending (3)</h3>
+                    </legend>
+                    <br>
+                    <table border="1" width="100%" cellpadding="8" cellspacing="0">
+                        <thead>
+                            <tr>
+                                <th>Order</th>
+                                <th>Customer</th>
+                                <th>Medicine</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-order-id="1042">
+                                <td>#1042</td>
+                                <td>Siyam</td>
+                                <td>Amoxicillin 500mg</td>
+                                <td>
+                                    <input type="button" value="Open">
+                                </td>
+                            </tr>
+                            <tr data-order-id="1045">
+                                <td>#1045</td>
+                                <td>Rafi</td>
+                                <td>Azithromycin</td>
+                                <td>
+                                    <input type="button" value="Open">
+                                </td>
+                            </tr>
+                            <tr data-order-id="1047">
+                                <td>#1047</td>
+                                <td>Sifa</td>
+                                <td>Ciprofloxacin</td>
+                                <td>
+                                    <input type="button" value="Open">
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <br>
+                </fieldset>
+            </td>
+
+            <td width="50%">
+                <fieldset>
+                    <legend>
+                        <h3 id="selectedOrderTitle">Order #1042 prescription</h3>
+                    </legend>
+                    <br>
+                    <table border="1" width="100%" height="150" cellpadding="0" cellspacing="0">
+                        <tr>
+                            <td align="center">Prescription image from customer</td>
+                        </tr>
+                    </table>
+
+                    <br>
+                    <table border="0" width="100%" cellpadding="5" cellspacing="0">
+                        <tr>
+                            <td><strong>Customer:</strong></td>
+                            <td id="rxCustomer" align="right">Siyam</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Medicine:</strong></td>
+                            <td id="rxMedicine" align="right">Amoxicillin 500mg</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Quantity:</strong></td>
+                            <td id="rxQuantity" align="right">10</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Doctor:</strong></td>
+                            <td id="rxDoctor" align="right">Dr. Arif Mahmud, BMDC-22814</td>
+                        </tr>
+                    </table>  
+
+                    <br>
+
+                    <form id="prescriptionReviewForm" action="" method="POST">
+                        <input type="hidden" id="rx_order_id" name="order_id" value="1042">
+                        <label for="note"><strong>Note to customer:</strong></label><br>
+                        <textarea id="note" name="note" rows="4" cols="40"></textarea>
+                        <br><br>
+                        <input type="submit" class="good" name="approve_order" value="Approve order">
+                        <input type="button" class="danger" id="rejectRxBtn" name="reject_prescription" value="Reject prescription">
+                    </form>
+                    <br>
+                </fieldset>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>

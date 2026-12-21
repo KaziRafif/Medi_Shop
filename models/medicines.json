@@ -1,0 +1,74 @@
+[
+    {
+        "id": "14",
+        "name": "Pentonix",
+        "category": "Antiseptic",
+        "vendor": "ACi",
+        "price": "25 tk",
+        "stock": "234",
+        "expiry": "2026-12-02",
+        "low_stock": "23",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "13",
+        "name": "pentonis",
+        "category": "Antiseptic",
+        "vendor": "ACI",
+        "price": "220 tk",
+        "stock": "555",
+        "expiry": "2026-12-09",
+        "low_stock": "23",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "12",
+        "name": "napa",
+        "category": "Painkiller",
+        "vendor": "squre",
+        "price": "55 tk",
+        "stock": "848484",
+        "expiry": "2026-12-02",
+        "low_stock": "100",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "11",
+        "name": "Glavisol",
+        "category": "Painkiller",
+        "vendor": "squre",
+        "price": "1002 tk",
+        "stock": "2222",
+        "expiry": "2026-12-22",
+        "low_stock": "22",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "10",
+        "name": "soft",
+        "category": "Vitamin",
+        "vendor": "aci",
+        "price": "85 tk",
+        "stock": "42",
+        "expiry": "2026-12-01",
+        "low_stock": "100",
+        "description": "",
+        "image": ""
+    },
+    {
+        "id": "9",
+        "name": "Savlon 100ml",
+        "category": "Antiseptic",
+        "vendor": "ACI",
+        "price": "120 tk",
+        "stock": "111",
+        "expiry": "2026-12-15",
+        "low_stock": "100",
+        "description": "",
+        "image": ""
+    }
+]

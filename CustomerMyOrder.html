@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediShop - My Orders</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <h1>MediShop</h1>
+
+ <div>
+        <a href="CustomerBrowseMedicine.html" class="active">Browse medicines</a>
+        <a href="CustomerCheckout.html">Checkout</a>
+        <a href="CustomerMyOrder.html">My orders</a>
+        <a href="CustomerUploadPrescription.html" class="active">Upload prescription</a>
+        <a href="CustomerReviewsansdFieldset.html">Reviews and feedback</a>
+        <a href="CustomerRateourStore.html">Rate our store</a>
+        <a href="Customerpanel.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+
+    <h2>My orders</h2>
+    <p>Track all your purchase history</p>
+
+    <fieldset>
+        <table border="1" width="100%" cellspacing="0">
+            <tr>
+                <th>Order</th><th>Date</th><th>Items</th><th>Total</th><th>Prescription</th><th>Payment</th><th>Status</th>
+            </tr>
+            <tr align="center">
+                <td>#1042</td><td>02 Nov</td><td>2</td><td>$145</td>
+                <td>Verified</td>
+                <td><span class="badge ok">Confirmed</span></td>
+                <td><span class="badge pending">On the way</span></td>
+            </tr>
+            <tr align="center">
+                <td>#1038</td><td>28 Oct</td><td>1</td><td>$85</td>
+                <td>Not needed</td>
+                <td><span class="badge ok">Confirmed</span></td>
+                <td><span class="badge ok">Delivered</span></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <fieldset>
+        <legend><h3>Empty state (new customer)</h3></legend>
+        <p align="center">No orders yet. Start shopping to see your orders here.</p>
+        <p align="center"><input type="button" value="Browse medicines"></p>
+    </fieldset>
+    <script src="js/script.js"></script>
+</body>
+</html>

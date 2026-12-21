@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - Orders</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    
+    <br><br>
+    
+    <h2>Orders</h2>
+    <p>Ready to hand over</p>
+    
+    <br>
+    
+    <fieldset>
+        <legend>
+            <h3>Orders List</h3>
+        </legend>
+        
+        <table border="1" width="100%">
+            <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Type</th>
+                <th>Prescription</th>
+                <th>Payment</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr align="center" data-order-id="1042">
+                <td>#1042</td>
+                <td>Siyam</td>
+                <td>Home delivery</td>
+                <td><span class="badge pending">Pending</span></td>
+                <td><span class="badge pending">Awaiting</span></td>
+                <td><span class="badge pending">On hold</span></td>
+                <td>
+                    <input type="button" value="View">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1043">
+                <td>#1043</td>
+                <td>Rafi</td>
+                <td>Pickup</td>
+                <td><span class="badge ok">Verified</span></td>
+                <td><span class="badge ok">Confirmed</span></td>
+                <td><span class="badge ok">Ready</span></td>
+                <td>
+                    <input type="button" class="good" value="Mark handed over">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1044">
+                <td>#1044</td>
+                <td>Sakib</td>
+                <td>Pickup</td>
+                <td><span class="badge bad">Rejected</span></td>
+                <td><span class="badge pending">Awaiting</span></td>
+                <td><span class="badge pending">On hold</span></td>
+                <td>
+                    <input type="button" value="View">
+                </td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    
+    <br><br>
+
+    <fieldset>
+        <legend>
+            <h3>Update Order Status</h3>
+        </legend>
+
+        <form id="orderStatusForm" action="" method="POST">
+            <label for="order_id">Order:</label>
+            <select id="order_id" name="order_id">
+                <option value="1042">#1042</option>
+                <option value="1043">#1043</option>
+                <option value="1044">#1044</option>
+            </select>
+
+            <label for="order_status">Status:</label>
+            <select id="order_status" name="order_status">
+                <option value="on_hold">On hold</option>
+                <option value="ready">Ready</option>
+                <option value="handed_over">Handed over</option>
+            </select>
+
+            <label for="handover_note">Handover note:</label>
+            <input type="text" id="handover_note" name="handover_note" placeholder="Optional note">
+
+            <input type="submit" class="good" name="update_order" value="Update order">
+        </form>
+    </fieldset>
+
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>

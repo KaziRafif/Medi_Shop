@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediShop Pharmacist - Payments</title>
+    <link rel="stylesheet" type="text/css" href="CSS/style.css">
+</head>
+<body>
+    
+    <h1>MediShop Pharmacist</h1>
+    <p>Pharmacist panel</p>
+    
+    <div class="nav">
+        <a href="PharmacistDashboard.html" class="active">Dashboard</a>
+        <a href="PharmacistPrescriptions.html">Prescriptions</a>
+        <a href="PharmacistPurchaseLimit.html">Purchase limits</a>
+        <a href="PharmacistPayments.html">Payments</a>
+        <a href="PharmacistOrders.html">Orders</a>
+        <a href="PharmacistStockCheck.html">Stock check</a>
+        <a href="PharmacistMyprofile.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+    <br><br>
+    
+    <h2>Payments</h2>
+    <p>Confirm customer payments</p>
+    
+    <br>
+    
+    <form id="paymentFilterForm" action="" method="GET">
+        <label for="status">Payment status</label>
+        <select id="status" name="status">
+            <option value="pending">Pending</option>
+            <option value="confirmed">Confirmed</option>
+            <option value="all">All</option>
+        </select>
+        <input type="submit" name="filter_payment" value="Filter">
+    </form>
+    <br><br>
+    <fieldset>
+        <legend>
+            <h3>Payment Records</h3>
+        </legend>
+        
+        <table border="1" width="100%">
+            <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Amount</th>
+                <th>Method</th>
+                <th>Transaction ID</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <tr align="center" data-order-id="1042">
+                <td>#1042</td>
+                <td>Siyam</td>
+                <td>৳ 340</td>
+                <td>bKash</td>
+                <td>8F2K91LQ</td>
+                <td><span class="badge pending">Awaiting</span></td>
+                <td>
+                    <input type="button" class="good" value="Confirm">
+                    <input type="button" class="danger" value="Reject">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1044">
+                <td>#1044</td>
+                <td>Sakib</td>
+                <td>৳ 120</td>
+                <td>Nagad</td>
+                <td>7D1X44PA</td>
+                <td><span class="badge pending">Awaiting</span></td>
+                <td>
+                    <input type="button" class="good" value="Confirm">
+                    <input type="button" class="danger" value="Reject">
+                </td>
+            </tr>
+            <tr align="center" data-order-id="1043">
+                <td>#1043</td>
+                <td>Rafi</td>
+                <td>৳ 85</td>
+                <td>Cash on pickup</td>
+                <td>-</td>
+                <td><span class="badge ok">Confirmed</span></td>
+                <td>
+                    <input type="button" value="View">
+                </td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    
+    <br><br>
+
+    <fieldset>
+        <legend>
+            <h3>Verify Payment Status</h3>
+        </legend>
+
+        <form id="verifyPaymentForm" action="" method="POST">
+            <label for="trx_id">Transaction ID:</label>
+            <input type="text" id="trx_id" name="trx_id" placeholder="e.g. 8F2K91LQ">
+
+            <label for="payment_action">Action:</label>
+            <select id="payment_action" name="payment_action">
+                <option value="confirm">Confirm</option>
+                <option value="reject">Reject</option>
+            </select>
+
+            <label for="payment_remark">Remark:</label>
+            <input type="text" id="payment_remark" name="payment_remark" placeholder="Optional remark">
+
+            <input type="submit" class="good" name="save_payment" value="Save payment status">
+        </form>
+    </fieldset>
+    
+    <br><br>
+    <script src="js/script.js"></script>
+</body>
+</html>

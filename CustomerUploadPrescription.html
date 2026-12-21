@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediShop - Upload Prescription</title>
+     <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <h1>MediShop</h1>
+
+ <div>
+        <a href="CustomerBrowseMedicine.html" class="active">Browse medicines</a>
+        <a href="CustomerCheckout.html">Checkout</a>
+        <a href="CustomerMyOrder.html">My orders</a>
+        <a href="CustomerUploadPrescription.html" class="active">Upload prescription</a>
+        <a href="CustomerReviewsansdFieldset.html">Reviews and feedback</a>
+        <a href="CustomerRateourStore.html">Rate our store</a>
+        <a href="Customerpanel.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+
+    <h2>Upload prescription</h2>
+    <p>Some medicines need a valid prescription. Upload it here and we will verify it.</p>
+
+    <fieldset>
+        <legend><h3>Prescription details</h3></legend>
+        <form action="" method="POST" enctype="multipart/form-data">
+         <table width="100%">
+        <tr>
+        <td width="50%">
+         <label>Order</label><br>
+        <select name="order_id" style="width: 100%;">
+        <option>Select an order</option>
+        <option>#1042</option>
+        <option>#1038</option>
+        <option>#1050</option>
+        </select>
+         </td>
+        <td width="50%">
+        <label>Medicine </label>
+        <br>
+        <select name="medicine" style="width: 100%;">
+        <option>Select a medicine</option>
+        <option>Amoxicillin 250mg</option>
+        </select>
+        </td>
+        </tr>
+        <tr>
+         <td>
+         <label>Doctor's name </label><br>
+          <input type="text" name="doctor_name" style="width: 100%;">
+            </td>
+            <td>
+             <label>Doctor's registration no. (optional)</label>
+             <br>
+            <input type="text" name="doctor_reg" style="width: 100%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Issue date </label><br>
+                        <input type="date" name="issue_date" style="width: 100%;">
+                    </td>
+                    <td>
+                        <label>Valid until (optional)</label><br>
+                        <input type="date" name="valid_until" style="width: 100%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label>Prescription file (JPG, PNG or PDF)</label><br>
+                        <input type="file" name="prescription_file" accept=".jpg,.jpeg,.png,.pdf">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label>Note for pharmacist (optional)</label><br>
+                        <textarea name="note" rows="4" style="width: 100%;"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" name="confirm" id="confirm">
+                        <label for="confirm">I confirm this prescription is genuine and belongs to me.</label>
+                    </td>
+                </tr>
+            </table>
+            <br>
+            <input type="reset" value="Clear" class="danger">
+            <input type="submit" value="Upload prescription">
+        </form>
+    </fieldset>
+
+    <fieldset>
+        <legend><h3>My uploaded prescriptions</h3></legend>
+        <table border="1" width="100%" cellspacing="0">
+            <tr>
+                <th>Order</th><th>Medicine</th><th>Doctor</th><th>Uploaded</th><th>Status</th>
+            </tr>
+            <tr align="center">
+                <td>#1042</td><td>Amoxicillin 250mg</td><td>Dr. Rahman</td><td>02 Nov</td>
+                <td><span class="badge ok">Verified</span></td>
+            </tr>
+            <tr align="center">
+                <td>#1050</td><td>Amoxicillin 250mg</td><td>Dr. Karim</td><td>10 Nov</td>
+                <td><span class="badge pending">Pending</span></td>
+            </tr>
+        </table>
+    </fieldset>
+    <script src="js/script.js"></script>
+</body>
+</html>

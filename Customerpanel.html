@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediShop - My Profile</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <h1>MediShop</h1>
+
+ <div>
+        <a href="CustomerBrowseMedicine.html" class="active">Browse medicines</a>
+        <a href="CustomerCheckout.html">Checkout</a>
+        <a href="CustomerMyOrder.html">My orders</a>
+        <a href="CustomerUploadPrescription.html" class="active">Upload prescription</a>
+        <a href="CustomerReviewsansdFieldset.html">Reviews and feedback</a>
+        <a href="CustomerRateourStore.html">Rate our store</a>
+        <a href="Customerpanel.html">My profile</a>
+        <a href="#" class="logout">Logout</a>
+    </div>
+
+    <h2>My profile</h2>
+    <p>Update your personal information</p>
+
+    <fieldset>
+        <legend><h3>Personal information</h3></legend>
+        <form action="" method="POST" enctype="multipart/form-data">
+            <table width="100%">
+                <tr>
+                    <td>
+                        <label>Full name</label><br>
+                        <input type="text" name="full_name" style="width: 100%;">
+                    </td>
+                    <td>
+                        <label>Email address</label><br>
+                        <input type="email" name="email" style="width: 100%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Phone number</label><br>
+                        <input type="text" name="phone" style="width: 100%;">
+                    </td>
+                    <td>
+                        <label>Address</label><br>
+                        <input type="text" name="address" style="width: 100%;">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <label>Profile picture</label><br>
+                        <input type="file" name="profile_picture">
+                    </td>
+                </tr>
+            </table>
+            <br>
+            <input type="button" value="Cancel" class="danger">
+            <input type="submit" value="Save changes">
+        </form>
+    </fieldset>
+    <script src="js/script.js"></script>
+</body>
+</html>
