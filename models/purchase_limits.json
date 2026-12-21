@@ -1,0 +1,23 @@
+[
+    {
+        "id": "5",
+        "medicine": "Amoxicillin 500mg",
+        "customer": "Siyam",
+        "max_qty": "33",
+        "period": "Per month"
+    },
+    {
+        "id": "4",
+        "medicine": "Napa 500mg",
+        "customer": "Sakib",
+        "max_qty": "2",
+        "period": "Per day"
+    },
+    {
+        "id": 5,
+        "medicine": "Amoxicillin 500mg",
+        "customer": "Siyam",
+        "max_qty": 33,
+        "period": "Per month"
+    }
+]
